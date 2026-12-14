@@ -1,0 +1,19 @@
+{
+  "name": "Webシステム開発Ⅴ Linux演習",
+  "image": "mcr.microsoft.com/devcontainers/php:8.3-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/apache2:1": {}
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "sudo service apache2 start || true",
+  "forwardPorts": [80],
+  "portsAttributes": {
+    "80": { "label": "Apache (演習Webサーバー)", "onAutoForward": "notify" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-azuretools.vscode-docker"]
+    }
+  },
+  "remoteUser": "vscode"
+}

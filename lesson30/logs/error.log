@@ -1,0 +1,5 @@
+[Tue Feb 03 09:25:31.100200 2026] [php:warn] [pid 1201] [client 203.0.113.66:51244] PHP Warning:  readfile(/var/www/html/files/../../../../etc/passwd): Failed to open stream in /var/www/html/download.php on line 12
+[Tue Feb 03 09:27:12.223344 2026] [php:error] [pid 1202] [client 203.0.113.66:51290] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error near 'UNION SELECT username,password FROM users' in /var/www/html/search.php on line 20
+[Tue Feb 03 09:31:01.500000 2026] [auth] [pid 1210] [client 198.51.100.23:40122] authentication failure for user 'admin'
+[Tue Feb 03 09:31:09.900000 2026] [auth] [pid 1210] [client 198.51.100.23:40140] authentication SUCCESS for user 'admin'
+[Tue Feb 03 10:02:44.000000 2026] [php:notice] [pid 1250] [client 192.0.2.16:33512] PHP Notice:  Undefined index: id in /var/www/html/products.php on line 5
